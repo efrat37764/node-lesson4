@@ -1,0 +1,14 @@
+{
+  "name": "ex.5",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "colors.js",
+  "scripts": {
+    "ex5.1": "node left-pad-title-case.js",
+    "ex5.2": "node colors.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
